@@ -9,9 +9,9 @@ The aim is to match class definition with [PyPSA](https://github.com/FRESNA/PyPS
 |Station| Station | _pypsa.components.SubStation_?|| (a) Is the (Sub-)Station relevant for PFA with PyPSA? |
 |...MVStation|||||
 |...LVStation|||||
-|Bus| ||||
-|Generator| | | | |
-| Load | | | |
+|Bus| BusDingo | pypsa.components.Bus | (a) Buses in Dingo currently not used|
+|Generator| SourceDingo | pypsa.components.Generator | (a) There exists a further Class called pypsa.components.Source -> Do we need this? |
+| Load | ? | pypsa.components.Load | (a) How to represent _Ersatzlasten_ at LVStations if LVGrid is not considered in the analysis? |
 
 
 ## Other questions
