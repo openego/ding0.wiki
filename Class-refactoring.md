@@ -34,7 +34,7 @@ Further attributes of line exist is PyPSA. Check UML diagram if these are needed
 * Shall all nodes be representated by Buses?
 
 
-## Ressources
+## Resources
 
 
 
