@@ -1,6 +1,7 @@
 ## Prerequisites
 
 - make sure the right version is set in setup.py
+- Make sure "What's new" file was updated and included in Docs
 
 ## Release
 
