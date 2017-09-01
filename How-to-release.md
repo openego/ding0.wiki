@@ -17,5 +17,6 @@
 
 ## After release
 
-- bump version to the next one
+- bump version to the next one (in dev branch) specified in `setup.py`
+- Add "What's new" file for next version: file itself and include statement in `whatsnews.rst`
 - Add Zenodo badges to GitHub: source code and data
