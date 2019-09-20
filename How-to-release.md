@@ -31,11 +31,11 @@
 
    5. Run Twine to upload all of the archives under dist to TestPyPI (you need to [register at TestPyPI](https://test.pypi.org/account/register/) first)
 
-      `(python3 -m) twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
+      `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
 
    6. Before uploading to PyPI you can now test the uploaded package by installing it from TestPyPI and check if everything works correctly (e.g. run an example).
 
-      `python3 -m pip install --index-url https://test.pypi.org/simple/ --no-deps example-pkg-your-username`
+      `pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple ding0`
 
    7. If everything works as expected you can now upload the new windpowerlib version to PyPI.
 
