@@ -41,9 +41,6 @@
 
       `twine upload dist/*`
 
-   2. The upload requires a `~/.pypirc` file with your PyPI credentials.
-   3. Make sure you are in `master` branch.
-   4. Use `python3 setup.py register sdist upload` to register and upload package to PyPI.
 5. List package versions in [[Installed-packages]] by using `conda list --export`
 
 
