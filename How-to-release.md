@@ -13,9 +13,9 @@
 2. Merge or let someone else merge it
 2. Check the rendering of the README file  on the master `python setup.py check -r -s`
 3. Create a [release tag](https://github.com/openego/ding0/releases) on `master`
-4. Release via [PyPI](https://pypi.python.org/pypi/ding0) (if you don't have permissions for this repo, ask @gplssm, @nesnoj)(this [link](https://packaging.python.org/tutorials/packaging-projects/#generating-distribution-archives) may be helpful)
+4. Release via [PyPI](https://pypi.python.org/pypi/ding0) (if you don't have permissions for this repo, ask @gplssm, @nesnoj) This [link](https://packaging.python.org/tutorials/packaging-projects/#generating-distribution-archives) may be helpful.
    1. Pull master to get the release tag (If you do not see the tag type 'git fetch'.)
-2. Make sure you have the latest versions of setuptools and wheel installed:
+   2. Make sure you have the latest versions of setuptools and wheel installed:
 
       `python3 -m pip install --user --upgrade setuptools wheel twine`
 
