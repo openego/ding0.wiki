@@ -37,7 +37,7 @@
 
       `pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple ding0`
 
-   7. If everything works as expected you can now upload the new windpowerlib version to PyPI.
+   7. If everything works as expected you can now upload the new ding0 version to PyPI.
 
       `twine upload dist/*`
 
