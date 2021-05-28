@@ -1,6 +1,6 @@
 ## Prerequisites
 
-- make sure the right version is set in setup.py
+- make sure the right version is set in setup.py and doc's conf.py
 - Make sure "What's new" file was updated and included in Docs
 - Check docs
     1. Build docs locally
